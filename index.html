@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Cartas da Masmorra</title>
+  <meta name="description" content="Rogue-lite de cartas minimalista: arraste ou use as setas pra fugir ou enfrentar cada carta da masmorra.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="hud">
+      <div class="hud-item">❤️ <span id="vida">100</span></div>
+      <div class="hud-item">💰 <span id="ouro">0</span></div>
+      <div class="hud-item">⚔️ <span id="ataque">0</span></div>
+      <div class="hud-item">🛡️ <span id="defesa">0</span></div>
+    </header>
+
+    <p class="instrucoes">Arraste a carta (ou use ← →) pra decidir</p>
+
+    <main class="mesa">
+      <div class="dica dica-esquerda">← Recusar</div>
+      <div id="carta" class="carta"></div>
+      <div class="dica dica-direita">Enfrentar →</div>
+    </main>
+
+    <div class="botoes-mobile">
+      <button id="botao-recusar" class="botao botao-recusar">← Recusar</button>
+      <button id="botao-enfrentar" class="botao botao-enfrentar">Enfrentar →</button>
+    </div>
+
+    <div id="tela-fim" class="tela-fim" hidden>
+      <div class="tela-fim-cartao">
+        <h2 id="fim-titulo"></h2>
+        <p id="fim-resumo"></p>
+        <button id="btn-reiniciar" class="botao botao-reiniciar">Jogar de novo</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
