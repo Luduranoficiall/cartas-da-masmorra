@@ -32,11 +32,12 @@ Requer Node 18+ (usa `node --experimental-strip-types` pra rodar teste sem compi
 
 ```bash
 npm install
-npm run build      # compila src/*.ts -> dist/*.js
-python3 -m http.server 8080   # ou qualquer servidor estático
+npm run build      # compila src/*.ts -> dist/ e copia index.html + styles.css pra lá
+cd dist && python3 -m http.server 8080   # ou qualquer servidor estático
 ```
 
-Abre `http://localhost:8080`.
+Abre `http://localhost:8080`. O `dist/` gerado é o pacote inteiro pronto pra qualquer hospedagem
+estática (é o que o `vercel.json` do repositório usa como `outputDirectory`).
 
 ## Regras
 
